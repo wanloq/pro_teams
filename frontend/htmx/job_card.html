@@ -1,0 +1,30 @@
+<div class="job-card" id="job-{{.ID}}">
+    <h3 class="job-title">{{.Title}}</h3>
+    <p class="job-description">{{.Description}}</p>
+    <p class="job-status">Status: <span class="{{.Status | statusClass}}">{{.Status}}</span></p>
+    
+    <div class="media-uploads">
+        <div class="before-upload">
+            <label for="before-media-{{.ID}}">Before Media:</label>
+            <input type="file" id="before-media-{{.ID}}" name="before_media" accept="image/*,video/*" hx-post="/jobs/{{.ID}}/upload" hx-target="#job-{{.ID}}" hx-swap="innerHTML" />
+            {{if .BeforeMediaURL}}
+                <img src="{{.BeforeMediaURL}}" alt="Before Media" class="media-preview" />
+            {{end}}
+        </div>
+        
+        <div class="after-upload">
+            <label for="after-media-{{.ID}}">After Media:</label>
+            <input type="file" id="after-media-{{.ID}}" name="after_media" accept="image/*,video/*" hx-post="/jobs/{{.ID}}/upload" hx-target="#job-{{.ID}}" hx-swap="innerHTML" />
+            {{if .AfterMediaURL}}
+                <img src="{{.AfterMediaURL}}" alt="After Media" class="media-preview" />
+            {{end}}
+        </div>
+    </div>
+
+    <div class="job-actions">
+        <button hx-get="/jobs/{{.ID}}/status?new_status=In Progress" hx-target="#job-{{.ID}}" hx-swap="innerHTML">Start Job</button>
+        <button hx-get="/jobs/{{.ID}}/status?new_status=Completed" hx-target="#job-{{.ID}}" hx-swap="innerHTML">Complete Job</button>
+        <button hx-get="/jobs/{{.ID}}/status?new_status=Under Review" hx-target="#job-{{.ID}}" hx-swap="innerHTML">Submit for Review</button>
+        <button hx-get="/jobs/{{.ID}}/status?new_status=Payment Ready" hx-target="#job-{{.ID}}" hx-swap="innerHTML">Mark for Payment</button>
+    </div>
+</div>

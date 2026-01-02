@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Teams - Project Management</title>
+    <link href="/static/css/tailwind.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+    <header class="bg-blue-600 text-white p-4">
+        <h1 class="text-2xl">Pro Teams Project Management</h1>
+        <nav>
+            <ul class="flex space-x-4">
+                <li><a href="/login" class="hover:underline">Login</a></li>
+                <li><a href="/register" class="hover:underline">Register</a></li>
+                <li><a href="/dashboard" class="hover:underline">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container mx-auto my-4">
+        {{ block "content" . }}{{ end }}
+    </main>
+    <footer class="bg-gray-800 text-white text-center p-4">
+        <p>&copy; {{ .Year }} Pro Teams. All rights reserved.</p>
+    </footer>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

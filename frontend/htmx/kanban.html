@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Kanban</title>
+    <link href="/static/css/tailwind.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+    <div class="container mx-auto p-4">
+        <h1 class="text-2xl font-bold mb-4">Project Management Kanban</h1>
+        <div class="grid grid-cols-5 gap-4">
+            <div class="col-span-1">
+                <h2 class="text-lg font-semibold">Pending</h2>
+                <div id="pending-jobs" class="bg-white rounded shadow p-2">
+                    <!-- HTMX will populate this section with job cards -->
+                </div>
+            </div>
+            <div class="col-span-1">
+                <h2 class="text-lg font-semibold">In Progress</h2>
+                <div id="in-progress-jobs" class="bg-white rounded shadow p-2">
+                    <!-- HTMX will populate this section with job cards -->
+                </div>
+            </div>
+            <div class="col-span-1">
+                <h2 class="text-lg font-semibold">Completed</h2>
+                <div id="completed-jobs" class="bg-white rounded shadow p-2">
+                    <!-- HTMX will populate this section with job cards -->
+                </div>
+            </div>
+            <div class="col-span-1">
+                <h2 class="text-lg font-semibold">Under Review</h2>
+                <div id="under-review-jobs" class="bg-white rounded shadow p-2">
+                    <!-- HTMX will populate this section with job cards -->
+                </div>
+            </div>
+            <div class="col-span-1">
+                <h2 class="text-lg font-semibold">Payment Ready</h2>
+                <div id="payment-ready-jobs" class="bg-white rounded shadow p-2">
+                    <!-- HTMX will populate this section with job cards -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Management Dashboard</title>
+    <link href="/static/css/tailwind.css" rel="stylesheet">
+    <script src="/static/js/app.js" defer></script>
+</head>
+<body class="bg-gray-100">
+    <header class="bg-blue-600 text-white p-4">
+        <h1 class="text-xl">Project Management Dashboard</h1>
+    </header>
+    <main class="p-4">
+        <div class="flex justify-between mb-4">
+            <h2 class="text-lg">Projects</h2>
+            <a href="/projects/new" class="bg-green-500 text-white px-4 py-2 rounded">Create New Project</a>
+        </div>
+        <div class="grid grid-cols-5 gap-4">
+            <div class="bg-white p-4 rounded shadow">
+                <h3 class="font-bold">Pending</h3>
+                <div id="pending-jobs" class="mt-2">
+                    <!-- HTMX will load pending jobs here -->
+                </div>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h3 class="font-bold">In Progress</h3>
+                <div id="in-progress-jobs" class="mt-2">
+                    <!-- HTMX will load in-progress jobs here -->
+                </div>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h3 class="font-bold">Completed</h3>
+                <div id="completed-jobs" class="mt-2">
+                    <!-- HTMX will load completed jobs here -->
+                </div>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h3 class="font-bold">Under Review</h3>
+                <div id="under-review-jobs" class="mt-2">
+                    <!-- HTMX will load under review jobs here -->
+                </div>
+            </div>
+            <div class="bg-white p-4 rounded shadow">
+                <h3 class="font-bold">Payment Ready</h3>
+                <div id="payment-ready-jobs" class="mt-2">
+                    <!-- HTMX will load payment ready jobs here -->
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
